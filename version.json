@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "lien": "https://t.me/+KcLBXI8oAE4zNjdk",
+  "version": 2,
   "message": "Nouvelle version : correction de Bugs",
   "annonce": {
+    
     "id": 1,
     "active": true,
     "titre": "Message du développeur TeamO",
